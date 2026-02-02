@@ -1,7 +1,7 @@
 table,
 th,
 td {
-    border: 1px solid black;
+    border: 1px solid rgb(211, 206, 206);
     border-collapse: collapse;
     margin: 10px;
     padding: 15px;
@@ -18,24 +18,24 @@ td {
 }
 
 #noclass {
-    background-color: rgb(135, 171, 239);
+    background-color: rgb(14, 83, 209);
 }
 
 #classtime {
-    background-color: rgb(107, 170, 44);
+    background-color: rgb(20, 103, 90);
     font-family: 'Times New Roman', Times, serif;
 }
 
 .day {
-    background-color: rgb(118, 118, 158);
+    background-color: rgb(170, 25, 117);
 }
 
 #daytime {
-    background-color: rgb(115, 115, 137);
+    background-color: rgb(165, 165, 188);
 }
 
 .time {
-    background-color: rgb(66, 209, 209);
+    background-color: rgb(173, 157, 188);
 }
 
 /* ishrat style */
